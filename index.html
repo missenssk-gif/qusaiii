@@ -7,6 +7,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- شريط أدوات تيسير الوصول -->
+    <div class="accessibility-toolbar" role="toolbar" aria-label="أدوات تيسير الوصول">
+        <div class="toolbar-title">تيسير الوصول</div>
+        <div class="toolbar-buttons">
+            <button id="decrease-font" aria-label="تصغير النص" title="تصغير النص">➖</button>
+            <button id="reset-font" aria-label="إعادة ضبط حجم النص" title="إعادة ضبط">🔄</button>
+            <button id="increase-font" aria-label="تكبير النص" title="تكبير النص">➕</button>
+            <button id="speak-text" aria-label="قراءة الصفحة" title="تحويل النص إلى صوت">🔊</button>
+            <button id="stop-speech" aria-label="إيقاف الصوت" title="إيقاف الصوت" style="display: none;">⏹️</button>
+        </div>
+    </div>
+
     <!-- Header -->
     <header>
         <div class="container">
@@ -47,6 +59,9 @@
             <p>جميع الحقوق محفوظة © 2026 فندق الكلاب</p>
         </div>
     </footer>
+
+    <!-- سكريبت تيسير الوصول -->
+    <script src="accessibility.js"></script>
 </body>
 </html>
 
